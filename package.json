@@ -1,0 +1,9 @@
+{
+  "name": "tsgo-bug-repro",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@typescript/native-preview": "^7.0.0-dev.20251118.1"
+  }
+}
